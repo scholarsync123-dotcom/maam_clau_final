@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap');
+
+:root {
+    --primary: #1e40af;
+}
+
+.tail-container {
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.hero-bg {
+    background: linear-gradient(rgba(30, 64, 175, 0.85), rgba(30, 64, 175, 0.85)), 
+                url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+}
+
+.slide {
+    scroll-snap-align: start;
+}
+
+.alert-pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.phone-frame {
+    border: 12px solid #1f2937;
+    border-radius: 48px;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+}
+
+/* Accessibility - High contrast focus */
+.focus-visible {
+    outline: 3px solid #3b82f6;
+    outline-offset: 4px;
+}
